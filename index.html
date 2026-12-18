@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10090d" />
+  <title>A Story Made for You — Yalda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="app">
+    <section id="intro" class="screen intro-screen active">
+      <div class="intro-image"></div>
+      <div class="intro-content">
+        <p class="eyebrow">A LITTLE WORLD, MADE FOR YOU</p>
+        <h1>A Story<br><em>Made for You</em></h1>
+        <p class="intro-subtitle">برای کسی که بودنش، خودش یک اتفاق قشنگه.</p>
+        <div class="intro-rule"><span></span><i>✦</i><span></span></div>
+        <p class="intro-note">یک داستان کوتاه؛ با چند انتخاب از طرف تو و یک نامه در انتهای مسیر.</p>
+        <button id="startBtn" class="primary-btn">شروع ماجرا <span>←</span></button>
+        <div class="intro-bottom">HAPPY BIRTHDAY, YALDA <b>✦</b></div>
+      </div>
+    </section>
+
+    <section id="story" class="screen story-screen">
+      <header class="topbar">
+        <div class="brand">FOR YALDA <span>✦</span></div>
+        <div class="progress-wrap">
+          <span id="stepLabel">01 / 04</span>
+          <div class="progress-track"><div id="progressBar"></div></div>
+        </div>
+      </header>
+
+      <div class="scene">
+        <img id="sceneImage" class="scene-image" alt="تصویر مرحله داستان" />
+        <div class="scene-shade"></div>
+        <div class="scene-caption">
+          <span id="sceneKicker">CHAPTER ONE</span>
+          <h2 id="sceneTitle">یک شروع قشنگ</h2>
+        </div>
+      </div>
+
+      <section class="dialogue-card">
+        <div class="dialogue-top">
+          <span class="dialogue-mark">✦</span>
+          <span id="dialogueCount">یک داستان برای تو</span>
+          <span class="dialogue-line"></span>
+        </div>
+        <p id="dialogueText" class="dialogue-text"></p>
+        <div id="choices" class="choices"></div>
+        <div class="dialogue-footer">
+          <span id="selectionHint">یکی از جواب‌ها رو انتخاب کن.</span>
+          <button id="nextBtn" class="next-btn" disabled>ادامه <span>←</span></button>
+        </div>
+      </section>
+      <footer class="story-footer">MADE WITH LOVE <span>♥</span></footer>
+    </section>
+
+    <section id="ending" class="screen ending-screen">
+      <div class="ending-backdrop"></div>
+      <div class="ending-content">
+        <p class="eyebrow">THE LAST LITTLE SURPRISE</p>
+        <div class="envelope-wrap">
+          <div class="envelope" id="envelope">
+            <div class="envelope-back"></div>
+            <div class="letter-preview"><span>برای یلدا</span><b>♥</b></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="wax-seal">Y</div>
+          </div>
+        </div>
+        <h2>یه نامه برای تو مونده...</h2>
+        <p class="ending-hint">این نامه با انتخاب‌هایی که کردی نوشته شده.</p>
+        <button id="openLetterBtn" class="primary-btn">باز کردن نامه <span>✦</span></button>
+        <article id="letter" class="letter-paper" aria-live="polite">
+          <div class="letter-topline">A LETTER FOR YALDA</div>
+          <h3>تولدت مبارک، یلدا.</h3>
+          <div id="letterBody" class="letter-body"></div>
+          <div class="letter-sign">با تمام دوست داشتنم،<br><strong>از طرف کسی که انتخابش تویی.</strong> <span>♥</span></div>
+        </article>
+        <button id="restartBtn" class="restart-btn">از اول دیدن داستان ↶</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
